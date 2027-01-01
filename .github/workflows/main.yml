@@ -221,7 +221,7 @@ jobs:
           run: |
             export ARTIFACTDIR=`pwd`/buildartifacts
 
-            pip install ntfc==0.0.3
+            pip install ntfc==0.0.4
             mkdir /github/workspace/nuttx-ntfc
             mkdir /github/workspace/nuttx-ntfc/external
             cd /github/workspace/nuttx-ntfc
